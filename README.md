@@ -5,6 +5,9 @@ Cada jogador tenta encontrar mais pares de cartas do que o adversário.
 
 🔗 **Jogue online:** https://SteveSilvas.github.io/Jogo_da_Memoria_React/
 
+> **Projeto arquivado — a versão mantida hoje é o [Competitiverso](https://github.com/SteveSilvas/Competitiverso).**
+> O jogo foi consolidado no catálogo do Competitiverso como **Jogo da Memória** (`/memoria`), com partida contra o bot, dois jogadores no mesmo aparelho e sala por Bluetooth entre dois celulares, junto dos outros onze jogos. Este repositório fica como referência do projeto original em React + Vite (e da variante em React Native); a demo continua publicada.
+
 ## Funcionalidades
 
 - Tela inicial para informar os nomes dos dois jogadores e a quantidade de cartas (10, 20, 30 ou 40).
